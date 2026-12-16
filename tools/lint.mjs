@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// 写作规范自检。规则来源：写作规范.md「动笔与自检」及各章禁令。
+// 写作规范自检。规则来源：写作规范.md 各节禁令与交稿自检条目。
 // 用法：node tools/lint.mjs [文件或目录...]   默认检查 content/articles 与 content/landing
 // 退出码：有 error 时为 1，只有 warn 时为 0。
 import fs from 'node:fs';
